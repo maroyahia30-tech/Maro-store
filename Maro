@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Maro - محل هدوم</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #f5f5f5;
+        }
+        h1 {
+            color: #000;
+        }
+        .box {
+            background: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h1>Maro</h1>
+        <p>أجمد محل هدوم 👕👖</p>
+        <p>📍العنوان: الاسماعيليه -المحطه الجديده-بجوار الزرعي البلاستيك</p>
+        <p>📞 تليفون: 01025854020</p>
+    </div>
+
+</body>
+</html>
